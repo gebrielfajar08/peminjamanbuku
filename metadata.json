@@ -1,0 +1,6 @@
+{
+  "name": "PustakaKita - Digital Sanctuary",
+  "description": "Aplikasi perpustakaan digital bernuansa tenang untuk menjelajahi katalog buku, peminjaman, detail buku, dan dashboard anggota.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
